@@ -1,0 +1,2 @@
+var r,t=document.querySelector("ul");function e(r){return Number(r.dataset.salary.replace(/[$,]/g,""))}(r=Array.from(t.children)).sort(function(r,t){return e(t)-e(r)}),r.forEach(function(r){return t.appendChild(r)}),Array.from(t.children).map(function(r){return{name:r.textContent.trim(),position:r.dataset.position,salary:e(r),age:Number(r.dataset.age)}});
+//# sourceMappingURL=index.0720864b.js.map
